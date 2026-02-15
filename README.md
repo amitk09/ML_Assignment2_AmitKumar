@@ -2,6 +2,7 @@
 # Breast Cancer Diagnosis – Multi-Model Classification (UCI)
 
 > **Course:** M.Tech- AIML 
+> **BITS ID** 2025AA05856
 > **Student:** *Amit Kumar*  
 > **Dataset:** UCI Breast Cancer Wisconsin (Diagnostic) – 569 instances, 30 features, binary labels (`malignant`, `benign`)
 
