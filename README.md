@@ -82,11 +82,7 @@ python model/naive_bayes.py
 python model/random_forest.py
 python model/xgboost_model.py
 
-# Verify metrics on labeled test set
-python evaluate_models.py
-
 # Launch UI
 streamlit run app.py
 ```
 
-**Note:** Upload `data/sample_test_with_target.csv` in the app to display metrics and confusion matrix; `sample_test.csv` (no target) shows predictions only.
